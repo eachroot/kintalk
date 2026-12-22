@@ -27,7 +27,7 @@
 [KinTalk-kit 网页组件](https://github.com/eachroot/kintalk-kit/blob/main/README.zh-CN.md) 在文章下方显示讨论，默认连接 [EachRoot（森邻）](https://github.com/eachroot) 的公共中继 `wss://kintalk.eachroot.com/`。站主无需部署服务器。
 
 - **用 KinPage（邻页）发布**　[启用「Nostr 评论」插件和站点评论](https://docs.eachroot.org/zh/kintalk/kinpage.html)，然后重新发布。邻页会把组件随站点一起发布，请跳过下面的脚本，避免重复加载。
-- **自己维护网页模板**　把下面这行代码放在 HTTPS 文章模板的正文之后，每页只插入一次。[查看嵌入指南](https://docs.eachroot.org/zh/kintalk/embed.html)
+- **自己维护网页模板**　如果网站使用 HTTPS，请把下面这行代码放在文章模板的正文之后，每页只插入一次。[查看嵌入指南](https://docs.eachroot.org/zh/kintalk/embed.html)
 
 ```html
 <script src="https://cdn.eachroot.com/kintalk/v1/comments.js" defer></script>

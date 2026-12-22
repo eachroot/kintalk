@@ -48,4 +48,4 @@ docker compose exec -T relay /app/strfry --version > "$backup/version.txt"
 
 - 普通 `docker compose down` 会保留命名卷 `db`；**避免使用 `down -v` 删除生产数据**。
 - 升级前先在独立卷测试恢复，保留旧镜像、旧数据库和配置；若上游更换数据库格式，请按上游升级说明导出和导入。
-- 建议持续监控：本机 `/metrics`、磁盘剩余空间、TLS 证书到期时间、策略拒绝率、备份新鲜度及外部只读探测。
+- 建议持续监控：本机 `/metrics`、磁盘剩余空间、TLS 证书到期时间、策略拒绝率、距上次成功备份的时间及外部只读探测。
