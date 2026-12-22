@@ -50,7 +50,7 @@ curl -fsS -H 'Accept: application/nostr+json' https://kintalk.eachroot.com/
 
 ## 4. 公网验收
 
-仅对自己管理的中继执行写探针。请先替换示例域名和测试文章标识。白名单模式使用 `write`，`site *` 模式改用 `write-open`。组件自动生成的文章标识可从渲染后评论区的 `data-topic` 属性获取。
+只在自己管理的中继上运行写入测试。请先替换示例域名和测试文章标识。白名单模式使用 `write`，`site *` 模式改用 `write-open`。组件自动生成的文章标识可从渲染后评论区的 `data-topic` 属性获取。
 
 ```bash
 topic='https://journal.example/30ee7516-4a16-4e7c-bb21-8bdf9c8cff01/'
